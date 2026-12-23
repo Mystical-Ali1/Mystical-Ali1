@@ -7,7 +7,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
+<a href="https://www.linkedin.com/in/aliasad12">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=0D0D0D&color=D4AF37" alt="LinkedIn" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=Mystical-Ali1&label=Visitors&color=D4AF37&style=for-the-badge&labelColor=0D0D0D" alt="Profile views" />
